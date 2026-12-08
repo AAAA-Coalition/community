@@ -1,0 +1,30 @@
+{
+  "title": "Editorial charter of the AAAA Coalition open publication series",
+  "upload_type": "publication",
+  "description": "<p>Editorial charter of an open, non-commercial publication series on EU cooperation programmes (Erasmus+, Horizon Europe): purpose, independence, sourcing and dating of every figure, what is never published, formats and licences, co-authorship with CRediT roles, open corrections. Not affiliated with the European Commission.</p><p>Source: <a href=\"https://github.com/AAAA-Coalition/community\">https://github.com/AAAA-Coalition/community</a></p>",
+  "creators": [
+    {
+      "name": "AAAA Coalition"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "editorial-charter",
+    "open-science",
+    "research-integrity",
+    "co-authorship",
+    "erasmus-plus",
+    "horizon-europe",
+    "eu-funding"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AAAA-Coalition/community",
+      "relation": "isSupplementTo",
+      "resource_type": "publication",
+      "scheme": "url"
+    }
+  ]
+}

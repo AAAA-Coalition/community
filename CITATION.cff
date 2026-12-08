@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata from this file."
+type: dataset
+title: "Editorial charter of the AAAA Coalition open publication series"
+abstract: "Editorial charter of an open, non-commercial publication series on EU cooperation programmes (Erasmus+, Horizon Europe): purpose, independence, sourcing and dating of every figure, what is never published, formats and licences, co-authorship with CRediT roles, open corrections. Not affiliated with the European Commission."
+authors:
+  - name: "AAAA Coalition"
+repository-code: "https://github.com/AAAA-Coalition/community"
+url: "https://github.com/AAAA-Coalition/community"
+license: CC-BY-4.0
+keywords:
+  - "editorial-charter"
+  - "open-science"
+  - "research-integrity"
+  - "co-authorship"
+  - "erasmus-plus"
+  - "horizon-europe"
+  - "eu-funding"
