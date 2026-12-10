@@ -24,6 +24,14 @@ The AAAA Coalition is a network of 60+ institutions, 1,600 academics working on 
 The charter builds on established references rather than replacing them: the [European Code of Conduct for Research Integrity](https://allea.org/code-of-conduct/) for honesty and accountability, and the [CRediT taxonomy](https://credit.niso.org/) for naming each contributor's role. What it adds is specific to EU-programme publications: every figure dated, rates as ranges, no EU emblem, no evaluator material, no partner name without consent, and a public correction rule.
 <!-- /aaaa-os:bloc pub12-04-charte -->
 
+<!-- aaaa-os:bloc pub12-05-forum-coauteurs-repli -->
+## Discussions and calls for co-authors (December 2026)
+
+The forum of the series is the [Discussions tab](https://github.com/AAAA-Coalition/community/discussions) of this repository. The **Ideas** category (calls for co-authors) uses a form ([.github/DISCUSSION_TEMPLATE/ideas.yml](.github/DISCUSSION_TEMPLATE/ideas.yml)) that asks what you would bring, the CRediT roles you expect, and **explicit consent** to be named. Rules shown on the form: public sources only, no unpublished proposal text, nothing seen as an evaluator, no partner name without written consent; partnership ideas are taken offline.
+
+**Prior art and delta.** GitHub documents the form syntax ([discussion category forms](https://docs.github.com/en/discussions/managing-discussions-for-your-community/syntax-for-discussion-category-forms)), and authorship roles follow the [CRediT taxonomy](https://credit.niso.org/). Our searches on 2026-11-30 (`gh search repos` for "call for co-authors", "co-author form" and "discussion template co-authors") returned no repository offering a co-authorship form for EU-programme research with explicit naming consent and CRediT roles; this form adds that.
+<!-- /aaaa-os:bloc pub12-05-forum-coauteurs-repli -->
+
 ## Licence
 
 Text in this repository is released under [CC BY 4.0](LICENSE).

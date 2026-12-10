@@ -1,0 +1,74 @@
+title: "[Co-authors] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to **offer to co-author** a publication of the series, or to **propose a pre-article** and look for co-authors.
+        Please read the [editorial charter](https://github.com/AAAA-Coalition/community/blob/main/EDITORIAL_CHARTER.md) first.
+
+        Never post here: unpublished proposal text, anything seen as an evaluator or reviewer, or the name of a partner without its written consent. Partnership ideas are taken offline, never negotiated in this thread.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you posting?
+      options:
+        - I want to co-author an existing publication
+        - I propose a new pre-article and look for co-authors
+        - I can contribute data or a source
+    validations:
+      required: true
+  - type: input
+    id: publication
+    attributes:
+      label: Publication or topic
+      description: Link to the publication, or a one-line research question.
+      placeholder: "e.g. Success rates of Erasmus+ calls 2021-2026: what the public data say"
+    validations:
+      required: true
+  - type: dropdown
+    id: programme
+    attributes:
+      label: Programme or stream
+      multiple: true
+      options:
+        - Erasmus+
+        - Horizon Europe
+        - MSCA
+        - EIC / EIT
+        - Lifelong learning, TVET, skills
+        - Other EU cooperation stream
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: What you would bring
+      description: Expertise, data, method, writing, review. Public sources only.
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: CRediT role(s) you expect
+      description: See https://credit.niso.org/
+      multiple: true
+      options:
+        - Conceptualization
+        - Data curation
+        - Formal analysis
+        - Investigation
+        - Methodology
+        - Software
+        - Validation
+        - Visualization
+        - Writing - original draft
+        - Writing - review & editing
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Consent
+      options:
+        - label: I agree to be named as a contributor (name and CRediT role) in the publication and its Zenodo record. I can withdraw before version 1.0 is released.
+          required: true
+        - label: My contribution uses public sources only and contains no unpublished proposal text, evaluator material or partner name without consent.
+          required: true
